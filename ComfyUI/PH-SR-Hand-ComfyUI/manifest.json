@@ -1,0 +1,45 @@
+{
+  "base": "Base.safetensors",
+  "vae": "Video.safetensors",
+  "lora": "Free.safetensors",
+  "models_sha256": {
+    "Video.safetensors": "04690af9832b1fa1ec9bd2118e5870b858fbc526998b41cfec9b0017d309edfc",
+    "Free.safetensors": "1cafe1d0f5681d27a77e5c13206f9b2dedad4827762034e69de425dd8635f6b2",
+    "Base.safetensors": "b7f31b23fcaa5285b614efa5db8bc86dfb9b984ac1466cb3869b4b84b1f7d6f8"
+  },
+  "comfyui": "fb3befd168731438f88bc96e0920a538e8649878",
+  "torch": "2.14.1+cu130",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "frames": 120,
+  "seed": 42,
+  "window": [
+    512,
+    512,
+    121
+  ],
+  "blend_pixels": 24,
+  "nodes": [
+    "PHHandBackbone",
+    "PHHandConditioning",
+    "PHHandPrepare",
+    "PHHandCompose"
+  ],
+  "sha256": {
+    "README.md": "ac0ac3aa044f0575720ad480737bf3b0957928a815c11f67f0100f3b0329e0ba",
+    "使用说明.md": "9065266d1d9a9354df3d48b49d41d7bb53698fc45a4db20ddf62444e75e14d00",
+    "LTX-LICENSE.txt": "4912471e6a71cc465ab7d0704957b077c69bfdf6f856845030585a5f1e48678e",
+    "input/PH-SR-Hand.mp4": "cc4d22dc022746db0ad932122bf388f59027acceaf5162beee42defd684a3cef",
+    "workflows/PH-SR-Hand.json": "5624df6e0b2cdf523168ac8507817ede0f49383edc094da170135d9db178a67d",
+    "workflows/PH-SR-Hand.api.json": "15a9c624b093968cc83e3ec14cf1928eb874aa29b50ffc2a90d8b3475f0b7edf",
+    "output/PH-SR-Hand-Result.mp4": "19ad8cac9f9079d73cdfedeb866a9757685f0d936f0d2998ca12b1125d5a60b5",
+    "output/PH-SR-Hand-Result-Crop.mp4": "5ae7a6e83d8407d005c0f8888b608dd6bf36dce425c246944675cf89ddd6aee3",
+    "output/PH-SR-Hand-Compare.mp4": "78276e06951d30c58159e1a4cb2a4001ec8c76b028405e6f8f2e1d41df605984",
+    "output/PH-SR-Hand-Compare.jpg": "1387aaf20a80217e356d15a4b7ccf6bd96bdcc1db4673853bfb7a523a2129e83",
+    "custom_nodes/phsr_hand/__init__.py": "29b03c890c7f82185dd0fe4421e41ebe8eb5d56c6b75ce494bc2846d8b8923c8",
+    "custom_nodes/phsr_hand/Context.safetensors": "0f9d43faac3417f59f9f248151a59b5c33db0e4e7435e60cb75a2bfcb4079488",
+    "custom_nodes/phsr_hand/hand_track.json": "078db2de0f79eb4446105034ef807f66e9582ac5636e048523430395400df837",
+    "custom_nodes/phsr_hand/video_weights.py": "3dcfaf410b47a0f6cb8bcfe0c8d97d17e8db2aa32f84740d2232514814b77aac"
+  }
+}
