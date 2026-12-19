@@ -6,12 +6,19 @@ PH-SR Studio reconstructs pixelated regions in videos locally. Open Source runs 
 
 ## Comparisons
 
-Each clip shows the original, the pixelated input and the two editions side by side. The rows show small, medium and large mosaic areas. Select a thumbnail to open the video.
+From left to right, the columns show the original, the pixelated input, Open Source and Latest. The rows show small, medium and large mosaic areas. Each animation loops through five mosaic patterns.
 
-| Hand | Feet |
-|:---:|:---:|
-| [![Hand](web/examples/hand.jpg)](web/examples/hand.mp4) | [![Feet](web/examples/testcase.jpg)](web/examples/testcase.mp4) |
-| [Play comparison](web/examples/hand.mp4) · [Full resolution](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-Comparison.mp4) | [Play comparison](web/examples/testcase.mp4) · [Full resolution](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Feet-Comparison.mp4) |
+### Hand
+
+![Hand](web/examples/hand.webp)
+
+[Download full-resolution MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-Comparison.mp4)
+
+### Feet
+
+![Feet](web/examples/testcase.webp)
+
+[Download full-resolution MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Feet-Comparison.mp4)
 
 ## What improves in Latest?
 
@@ -22,9 +29,9 @@ Both editions use the same pixelated input. AI-generated details can differ from
 
 ## Windows quick start
 
-[Windows x64 client](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Video tutorial · 2 min 23 sec](web/tutorial/PH-SR-Studio-EN.mp4) · [1080p download](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
+[Windows x64 client](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.en.md#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
 
-[![Windows setup](web/tutorial/PH-SR-Studio-EN.jpg)](web/tutorial/PH-SR-Studio-EN.mp4)
+![Windows setup and export](web/tutorial/PH-SR-Studio-EN.webp)
 
 1. Use 64-bit Windows with a CUDA-capable NVIDIA GPU. Allow 17 GiB of storage for the models.
 2. Extract the app and run `PH-SR Studio.exe`. Check the selected GPU, choose an edition and click **Download**.
@@ -36,9 +43,9 @@ The app downloads the selected [model files](https://huggingface.co/ppphhh26/PH-
 
 ## ComfyUI Open Source
 
-[Download workflow and custom nodes](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-ComfyUI.zip) · [Setup guide](ComfyUI/PH-SR-Hand-ComfyUI/README.md) · [Input clip](ComfyUI/PH-SR-Hand-ComfyUI/input/PH-SR-Hand.mp4) · [Full output](ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Result.mp4)
+[Download workflow and custom nodes](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-ComfyUI.zip) · [Setup guide](ComfyUI/PH-SR-Hand-ComfyUI/README.md) · [Download input](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/input/PH-SR-Hand.mp4) · [Download output](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Result.mp4)
 
-[![Compare the input and the output](ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Compare.jpg)](ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Compare.mp4)
+![ComfyUI hand example, input and output](web/examples/comfyui.webp)
 
 The hand example includes the workflow, custom nodes, fixed conditioning, crop coordinates and reference videos. Reuse the three Studio Open Source model files or follow the Hugging Face links in the setup guide.
 

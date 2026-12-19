@@ -6,12 +6,19 @@ PH-SR Studio 在本地重建视频中的马赛克区域。开源版可在 Window
 
 ## 效果对比
 
-从左到右依次为原片、打码输入、开源版和最新版。从上到下依次为小、中、大三种打码范围。点击封面查看视频。
+从左到右依次为原片、打码输入、开源版和最新版。从上到下依次为小、中、大三种打码范围。每段动图循环展示 5 种打码样式。
 
-| 手部 | 脚部 |
-|:---:|:---:|
-| [![手部](web/examples/hand.jpg)](web/examples/hand.mp4) | [![脚部](web/examples/testcase.jpg)](web/examples/testcase.mp4) |
-| [查看对比](web/examples/hand.mp4) · [高清版](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-Comparison.mp4) | [查看对比](web/examples/testcase.mp4) · [高清版](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Feet-Comparison.mp4) |
+### 手部
+
+![手部](web/examples/hand.webp)
+
+[下载高清 MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-Comparison.mp4)
+
+### 脚部
+
+![脚部](web/examples/testcase.webp)
+
+[下载高清 MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Feet-Comparison.mp4)
 
 ## 最新版有哪些提升？
 
@@ -22,9 +29,9 @@ PH-SR Studio 在本地重建视频中的马赛克区域。开源版可在 Window
 
 ## Windows 快速开始
 
-[下载 Windows x64 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [中文教程 · 2 分 32 秒](web/tutorial/PH-SR-Studio-ZH.mp4) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
+[下载 Windows x64 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
 
-[![Windows 安装与使用](web/tutorial/PH-SR-Studio-ZH.jpg)](web/tutorial/PH-SR-Studio-ZH.mp4)
+![Windows 安装与使用](web/tutorial/PH-SR-Studio-ZH.webp)
 
 1. 使用 64 位 Windows 和支持 CUDA 的 NVIDIA 显卡，为模型预留 17 GiB 空间。
 2. 解压客户端，运行 `PH-SR Studio.exe`。确认显卡后选择版本，点击「下载所选」。
@@ -36,9 +43,9 @@ PH-SR Studio 在本地重建视频中的马赛克区域。开源版可在 Window
 
 ## ComfyUI 开源版
 
-[下载工作流和自定义节点](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-ComfyUI.zip) · [安装说明](ComfyUI/PH-SR-Hand-ComfyUI/使用说明.md) · [打码输入](ComfyUI/PH-SR-Hand-ComfyUI/input/PH-SR-Hand.mp4) · [输出成片](ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Result.mp4)
+[下载工作流和自定义节点](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-ComfyUI.zip) · [安装说明](ComfyUI/PH-SR-Hand-ComfyUI/使用说明.md) · [下载打码输入](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/input/PH-SR-Hand.mp4) · [下载输出成片](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Result.mp4)
 
-[![手部示例输入和输出对比](ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Compare.jpg)](ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Compare.mp4)
+![ComfyUI 手部示例输入和输出对比](web/examples/comfyui.webp)
 
 示例包含手部工作流、自定义节点、固定条件文件、取景轨迹和参考视频。三个模型文件可复用 Studio 开源版已下载的文件，也可以通过安装说明中的 Hugging Face 链接下载。
 
