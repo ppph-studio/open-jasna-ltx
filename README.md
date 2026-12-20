@@ -37,7 +37,7 @@ Both editions use the same low-resolution input. AI-generated details can differ
 2. Extract the app and run `PH-SR Studio.exe`. Check the selected GPU, choose an edition and click **Download**.
 3. Open Studio, drag in a video and try a five-second preview.
 
-Latest requires a compatible TPM 2.0 and device certificate. Activate online once under **Latest → License**. You can then verify your license offline on the same PC and Windows account.
+**Activate Latest**　You don’t need a separate Studio account. On the PC you plan to use, select **Latest → License**, paste your code and click **Activate** while online. You can then verify your license offline on the same PC with the same Windows account.
 
 The app downloads the selected [model files](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main) on first use. If you prefer ZIP, [download it from Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true).
 
@@ -61,4 +61,4 @@ before use except as provided in Section 2.2.
 
 [Afdian](https://afdian.com/a/ppphhh-lab/plan)　·　[UniFans](https://app.unifans.io/c/ppphhh___)　·　[Ko-fi](https://ko-fi.com/s/713afd0a28)
 
-**Activation code delivery**　Automatic delivery is not yet available on any of these platforms. The author will send your activation code manually **within 24 hours** of successful payment.
+**Getting your code**　Choose one of the platforms above. The author sends activation codes manually **within 24 hours** of payment. Delivery is not automatic.

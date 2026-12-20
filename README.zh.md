@@ -37,7 +37,7 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 2. 解压客户端，运行 `PH-SR Studio.exe`。确认显卡后选择版本，点击「下载所选」。
 3. 进入 Studio，拖入视频，先生成 5 秒预览。
 
-最新版需要兼容的 TPM 2.0 和设备证书。在「最新版 → 授权」中联网激活一次，之后可在同一台电脑、同一 Windows 账户下离线验证。
+**激活最新版**　无需另行注册 Studio 账号。在准备使用的电脑上选择「最新版」→「授权」，粘贴激活码，点击「联网激活」。之后可在同一台电脑、同一 Windows 账户下离线验证。
 
 首次启动时，客户端会按需下载 [Hugging Face 上的模型](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main)。如需 ZIP 格式，可从 [Hugging Face 下载客户端](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true)。
 
@@ -57,4 +57,4 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 
 [爱发电](https://afdian.com/a/ppphhh-lab/plan)　·　[引力圈](https://app.unifans.io/c/ppphhh___)　·　[Ko-fi](https://ko-fi.com/s/713afd0a28)
 
-**激活码发放说明**　以上平台暂未接入自动发码。付款成功后，作者会在 **24 小时内**手动发送激活码。
+**领取激活码**　任选上方一个平台赞助即可。各平台暂未开通自动发码，作者会在付款成功后 **24 小时内** 手动发送激活码。
