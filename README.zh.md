@@ -55,6 +55,6 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 
 ## 赞助当前项目获取最新版
 
-[爱发电](https://afdian.com/a/ppphhh-lab/plan)　·　[引力圈](https://app.unifans.io/c/ppphhh___)　·　[Ko-fi](https://ko-fi.com/ppphhhlab)
+[爱发电](https://afdian.com/a/ppphhh-lab/plan)　·　[引力圈](https://app.unifans.io/c/ppphhh___)　·　[Ko-fi](https://ko-fi.com/s/713afd0a28)
 
 **激活码发放说明**　以上平台暂未接入自动发码。付款成功后，作者会在 **24 小时内**手动发送激活码。

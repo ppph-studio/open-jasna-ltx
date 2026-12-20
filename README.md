@@ -59,6 +59,6 @@ before use except as provided in Section 2.2.
 
 ## Support this project to get the Latest edition
 
-[Afdian](https://afdian.com/a/ppphhh-lab/plan)　·　[UniFans](https://app.unifans.io/c/ppphhh___)　·　[Ko-fi](https://ko-fi.com/ppphhhlab)
+[Afdian](https://afdian.com/a/ppphhh-lab/plan)　·　[UniFans](https://app.unifans.io/c/ppphhh___)　·　[Ko-fi](https://ko-fi.com/s/713afd0a28)
 
 **Activation code delivery**　Automatic delivery is not yet available on any of these platforms. The author will send your activation code manually **within 24 hours** of successful payment.
