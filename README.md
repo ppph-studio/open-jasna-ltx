@@ -2,11 +2,11 @@
 
 **简体中文** · [English](README.en.md) · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio)
 
-PH-SR Studio 在本地重建视频中的马赛克区域。开源版可在 Windows 客户端或 [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) 中使用，无需激活。最新版需在 Windows 客户端中激活。
+PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区域的分辨率，重建轮廓和纹理。开源版可在 Windows 客户端或 [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) 中使用，无需激活。最新版需在 Windows 客户端中激活。
 
 ## 效果对比
 
-从左到右依次为原片、打码输入、开源版和最新版。从上到下依次为小、中、大三种打码范围。每段动图循环展示 5 种打码样式。
+从左到右依次为原片、低清输入、开源版和最新版。每段动图展示 5 种低清效果，三行分别对应小、中、大三种低清区域。
 
 ### 手部
 
@@ -23,9 +23,9 @@ PH-SR Studio 在本地重建视频中的马赛克区域。开源版可在 Window
 ## 最新版有哪些提升？
 
 - **细节更清晰**　对比开源版，最新版能更好地区分相邻的细小轮廓，指尖、关节和阴影的过渡也更接近原片。
-- **适用范围更广**　在这两组素材中，换用不同大小的马赛克块、改变打码范围后，最新版的轮廓和明暗在多数情况下仍更接近原片。
+- **适用范围更广**　在这两组示例中，即使低清程度和区域大小不同，最新版重建的轮廓和明暗在多数情况下仍更接近原片。
 
-两版使用相同的打码输入。AI 重建的细节可能与原片不同。
+两版使用相同的低清输入。AI 重建的细节可能与原片不同。
 
 ## Windows 快速开始
 
@@ -43,7 +43,7 @@ PH-SR Studio 在本地重建视频中的马赛克区域。开源版可在 Window
 
 ## ComfyUI 开源版
 
-[下载工作流和自定义节点](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-ComfyUI.zip) · [安装说明](ComfyUI/PH-SR-Hand-ComfyUI/使用说明.md) · [下载打码输入](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/input/PH-SR-Hand.mp4) · [下载输出成片](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Result.mp4)
+[下载工作流和自定义节点](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-ComfyUI.zip) · [安装说明](ComfyUI/PH-SR-Hand-ComfyUI/使用说明.md) · [下载低清输入](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/input/PH-SR-Hand.mp4) · [下载输出成片](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Result.mp4)
 
 ![ComfyUI 手部示例输入和输出对比](web/examples/comfyui.webp)
 

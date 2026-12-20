@@ -2,11 +2,11 @@
 
 [简体中文](README.md) · **English** · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.en.md)
 
-PH-SR Studio reconstructs pixelated regions in videos locally. Open Source runs in the Windows app or [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) without activation. Activate Latest in the Windows app.
+PH-SR Studio is a video super-resolution model that increases the resolution of low-detail regions in videos by reconstructing edges and textures. Open Source runs in the Windows app or [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) without activation. Activate Latest in the Windows app.
 
 ## Comparisons
 
-From left to right, the columns show the original, the pixelated input, Open Source and Latest. The rows show small, medium and large mosaic areas. Each animation loops through five mosaic patterns.
+The columns show the original, the low-resolution input, Open Source and Latest. Each animation shows five types of detail loss. The rows show small, medium and large low-resolution regions.
 
 ### Hand
 
@@ -23,9 +23,9 @@ From left to right, the columns show the original, the pixelated input, Open Sou
 ## What improves in Latest?
 
 - **Finer detail.** Compared with Open Source, Latest separates closely spaced contours more clearly and better reproduces subtle shading around fingertips and joints.
-- **More consistent results across inputs.** In these two clips, Latest generally stayed closer to the original outlines and shading as the mosaic block size and coverage changed.
+- **More consistent results across inputs.** In these examples, Latest generally preserves outlines and shading more accurately across different levels of detail loss and different region sizes.
 
-Both editions use the same pixelated input. AI-generated details can differ from the original.
+Both editions use the same low-resolution input. AI-generated details can differ from the original.
 
 ## Windows quick start
 
@@ -43,7 +43,7 @@ The app downloads the selected [model files](https://huggingface.co/ppphhh26/PH-
 
 ## ComfyUI Open Source
 
-[Download workflow and custom nodes](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-ComfyUI.zip) · [Setup guide](ComfyUI/PH-SR-Hand-ComfyUI/README.md) · [Download input](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/input/PH-SR-Hand.mp4) · [Download output](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Result.mp4)
+[Download workflow and custom nodes](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-ComfyUI.zip) · [Setup guide](ComfyUI/PH-SR-Hand-ComfyUI/README.md) · [Download low-resolution input](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/input/PH-SR-Hand.mp4) · [Download output](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Result.mp4)
 
 ![ComfyUI hand example, input and output](web/examples/comfyui.webp)
 

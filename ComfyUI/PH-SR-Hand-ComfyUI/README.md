@@ -1,6 +1,6 @@
 # PH-SR Open Source · Hand example
 
-[中文说明](使用说明.md) · [Input](input/PH-SR-Hand.mp4) · [Full output](output/PH-SR-Hand-Result.mp4) · [Model window](output/PH-SR-Hand-Result-Crop.mp4) · [Comparison](output/PH-SR-Hand-Compare.mp4)
+[中文说明](使用说明.md) · [Low-resolution input](input/PH-SR-Hand.mp4) · [Full output](output/PH-SR-Hand-Result.mp4) · [Model window](output/PH-SR-Hand-Result-Crop.mp4) · [Comparison](output/PH-SR-Hand-Compare.mp4)
 
 ## Run in ComfyUI
 
