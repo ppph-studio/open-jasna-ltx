@@ -1,60 +1,64 @@
 # PH-SR Studio
 
-**简体中文** · [English](README.en.md) · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio)
+**English** · [简体中文](README.zh.md) · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio) · [HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
 
-PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区域的分辨率，重建轮廓和纹理。开源版可在 Windows 客户端或 [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) 中使用，无需激活。最新版需在 Windows 客户端中激活。
+PH-SR Studio is a video super-resolution model that increases the resolution of low-detail regions in videos by reconstructing edges and textures. Open Source runs in the Windows app or [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) without activation. Activate Latest in the Windows app.
 
-## 效果对比
+## Comparisons
 
-从左到右依次为原片、低清输入、开源版和最新版。每段动图展示 5 种低清效果，三行分别对应小、中、大三种低清区域。
+The columns show the original, the low-resolution input, Open Source and Latest. Each animation shows five types of detail loss. The rows show small, medium and large low-resolution regions.
 
-### 手部
+### Hand
 
-![手部](web/examples/hand.webp)
+![Hand](web/examples/hand.webp)
 
-[下载高清 MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-Comparison.mp4)
+[Download full-resolution MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-Comparison.mp4)
 
-### 脚部
+### Feet
 
-![脚部](web/examples/testcase.webp)
+![Feet](web/examples/testcase.webp)
 
-[下载高清 MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Feet-Comparison.mp4)
+[Download full-resolution MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Feet-Comparison.mp4)
 
-## 最新版有哪些提升？
+## What improves in Latest?
 
-- **细节更清晰**　对比开源版，最新版能更好地区分相邻的细小轮廓，指尖、关节和阴影的过渡也更接近原片。
-- **适用范围更广**　在这两组示例中，即使低清程度和区域大小不同，最新版重建的轮廓和明暗在多数情况下仍更接近原片。
+- **Finer detail.** Compared with Open Source, Latest separates closely spaced contours more clearly and better reproduces subtle shading around fingertips and joints.
+- **More consistent results across inputs.** In these examples, Latest generally preserves outlines and shading more accurately across different levels of detail loss and different region sizes.
 
-两版使用相同的低清输入。AI 重建的细节可能与原片不同。
+Both editions use the same low-resolution input. AI-generated details can differ from the original.
 
-## Windows 快速开始
+## Windows quick start
 
-[下载 Windows x64 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
+[Windows x64 client](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
 
-![Windows 安装与使用](web/tutorial/PH-SR-Studio-ZH.webp)
+![Windows setup and export](web/tutorial/PH-SR-Studio-EN.webp)
 
-1. 使用 64 位 Windows 和支持 CUDA 的 NVIDIA 显卡，为模型预留 17 GiB 空间。
-2. 解压客户端，运行 `PH-SR Studio.exe`。确认显卡后选择版本，点击「下载所选」。
-3. 进入 Studio，拖入视频，先生成 5 秒预览。
+1. Use 64-bit Windows with a CUDA-capable NVIDIA GPU. Allow 17 GiB of storage for the models.
+2. Extract the app and run `PH-SR Studio.exe`. Check the selected GPU, choose an edition and click **Download**.
+3. Open Studio, drag in a video and try a five-second preview.
 
-最新版需要兼容的 TPM 2.0 和设备证书。在「最新版 → 授权」中联网激活一次，之后可在同一台电脑、同一 Windows 账户下离线验证。
+Latest requires a compatible TPM 2.0 and device certificate. Activate online once under **Latest → License**. You can then verify your license offline on the same PC and Windows account.
 
-首次启动时，客户端会按需下载 [Hugging Face 上的模型](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main)。如需 ZIP 格式，可从 [Hugging Face 下载客户端](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true)。
+The app downloads the selected [model files](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main) on first use. If you prefer ZIP, [download it from Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true).
 
-## ComfyUI 开源版
+## ComfyUI Open Source
 
-[下载工作流和自定义节点](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-ComfyUI.zip) · [安装说明](ComfyUI/PH-SR-Hand-ComfyUI/使用说明.md) · [下载低清输入](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/input/PH-SR-Hand.mp4) · [下载输出成片](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Result.mp4)
+[Download workflow and custom nodes](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-ComfyUI.zip) · [Setup guide](ComfyUI/PH-SR-Hand-ComfyUI/README.md) · [Download low-resolution input](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/input/PH-SR-Hand.mp4) · [Download output](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/ComfyUI/PH-SR-Hand-ComfyUI/output/PH-SR-Hand-Result.mp4)
 
-![ComfyUI 手部示例输入和输出对比](web/examples/comfyui.webp)
+![ComfyUI hand example, input and output](web/examples/comfyui.webp)
 
-示例包含手部工作流、自定义节点、固定条件文件、取景轨迹和参考视频。三个模型文件可复用 Studio 开源版已下载的文件，也可以通过安装说明中的 Hugging Face 链接下载。
+The hand example includes the workflow, custom nodes, fixed conditioning, crop coordinates and reference videos. Reuse the three Studio Open Source model files or follow the Hugging Face links in the setup guide.
 
-## 许可
+## License
 
-本项目基于 Lightricks Ltd. 的 LTX-2.x 修改并打包。使用和再分发须遵守[社区许可协议](LTX-LICENSE.txt)，包括第 4 节及附件 A 全文。符合协议定义的商业实体，除第 2.2 节规定的例外情形外，须在使用前另向 Lightricks 取得付费许可。
+PH-SR Studio modified and packaged these derivatives of LTX-2.x by Lightricks Ltd.
+The [LTX-2.x Community License Agreement](LTX-LICENSE.txt), including Section 4 and
+Attachment A in full, governs use and redistribution. Commercial Entities
+as defined in that agreement must obtain a separate paid license from Lightricks
+before use except as provided in Section 2.2.
 
-## 赞助当前项目获取最新版
+## Support this project to get the Latest edition
 
-[爱发电](https://afdian.com/a/ppphhh-lab/plan)　·　[引力圈](https://app.unifans.io/c/ppphhh___)　·　[Ko-fi](https://ko-fi.com/ppphhhlab)
+[Afdian](https://afdian.com/a/ppphhh-lab/plan)　·　[UniFans](https://app.unifans.io/c/ppphhh___)　·　[Ko-fi](https://ko-fi.com/ppphhhlab)
 
-**激活码发放说明**　以上平台暂未接入自动发码。付款成功后，作者会在 **24 小时内**手动发送激活码。
+**Activation code delivery**　Automatic delivery is not yet available on any of these platforms. The author will send your activation code manually **within 24 hours** of successful payment.

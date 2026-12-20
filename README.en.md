@@ -1,6 +1,6 @@
 # PH-SR Studio
 
-[简体中文](README.md) · **English** · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.en.md)
+**English** · [简体中文](README.zh.md) · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio) · [HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
 
 PH-SR Studio is a video super-resolution model that increases the resolution of low-detail regions in videos by reconstructing edges and textures. Open Source runs in the Windows app or [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) without activation. Activate Latest in the Windows app.
 
@@ -29,7 +29,7 @@ Both editions use the same low-resolution input. AI-generated details can differ
 
 ## Windows quick start
 
-[Windows x64 client](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.en.md#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
+[Windows x64 client](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
 
 ![Windows setup and export](web/tutorial/PH-SR-Studio-EN.webp)
 
