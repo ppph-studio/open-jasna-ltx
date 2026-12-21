@@ -1,6 +1,6 @@
 # PH-SR Studio
 
-[English](README.md) · **简体中文** · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md) · [镜像首页](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
+[English](README.md) · **简体中文** · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.2) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md) · [镜像首页](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
 
 PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区域的分辨率，重建轮廓和纹理。开源版可在 Windows 客户端或 [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) 中使用，无需激活。最新版需在 Windows 客户端中激活。
 
@@ -29,17 +29,28 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 
 ## Windows 快速开始
 
-[下载 Windows x64 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
+[下载 Windows x64 客户端 · v1.1.2](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.2) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
 
 ![Windows 安装与使用](web/tutorial/PH-SR-Studio-ZH.webp)
 
-1. 使用 64 位 Windows 和支持 CUDA 的 NVIDIA 显卡，为模型预留 17 GiB 空间。
+**从 v1.0.0、v1.1.0 或 v1.1.1 升级**　关闭 Studio，将 v1.1.2 解压到新目录。把旧版的 `engine/models` 文件夹和已有的版本文件（`Free.safetensors` 或 `Studio.dsm`）复制到新目录的相同位置。启动后会自动校验，继续使用原版本无需重新下载模型。
+
+1. 使用 64 位 Windows，配备**至少 16 GB 系统内存**和支持 CUDA 的 NVIDIA 显卡。显存单独检测，支持 12 GB 显存的显卡。为模型预留 17 GiB 空间。
 2. 解压客户端，运行 `PH-SR Studio.exe`。确认显卡后选择版本，点击「下载所选」。
 3. 进入 Studio，拖入视频，先生成 5 秒预览。
 
 **激活最新版**　无需另行注册 Studio 账号。在准备使用的电脑上选择「最新版」→「授权」，粘贴激活码，点击「联网激活」。之后可在同一台电脑、同一 Windows 账户下离线验证。
 
-首次启动时，客户端会按需下载 [Hugging Face 上的模型](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main)。如需 ZIP 格式，可从 [Hugging Face 下载客户端](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true)。
+首次启动时，客户端会按需下载 [Hugging Face 上的模型](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main)。如需 ZIP 格式，可从 [Hugging Face 下载客户端](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.2)。
+
+## 遇到问题时如何反馈
+
+如果客户端自动切换到较慢的备用方案，进度条下方会持续显示黄色提示，说明原因和正在使用的方案。任务仍在运行，可以继续等待。
+
+1. 预览或导出失败时，先按状态栏提示重试。如果仍然失败，点击「错误详情」→「复制报错信息提交给作者」。
+2. 检查复制的内容后，粘贴到 [GitHub 新问题](https://github.com/ppph-studio/open-jasna-ltx/issues/new)，或在 [Hugging Face 社区](https://huggingface.co/ppphhh26/PH-SR-Studio/discussions)发起讨论。请补充出错前的操作，以及是否每次都能复现。
+
+客户端不会自动上传。复制内容包含任务设置、可读取的显卡信息和去掉私人路径的调用栈。点击「打开本机日志」可查看完整堆栈。最近 10 份错误日志保存在 `%LOCALAPPDATA%\PH-SR Studio\Logs`，可能包含私人文件名和路径，请勿直接公开，也不要发送激活码或许可证文件。
 
 ## ComfyUI 开源版
 

@@ -1,6 +1,6 @@
 # PH-SR Studio
 
-**English** · [简体中文](README.zh.md) · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio) · [HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
+**English** · [简体中文](README.zh.md) · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.2) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio) · [HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
 
 PH-SR Studio is a video super-resolution model that increases the resolution of low-detail regions in videos by reconstructing edges and textures. Open Source runs in the Windows app or [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) without activation. Activate Latest in the Windows app.
 
@@ -29,17 +29,28 @@ Both editions use the same low-resolution input. AI-generated details can differ
 
 ## Windows quick start
 
-[Windows x64 client](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.0.0) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
+[Windows x64 · v1.1.2](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.2) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
 
 ![Windows setup and export](web/tutorial/PH-SR-Studio-EN.webp)
 
-1. Use 64-bit Windows with a CUDA-capable NVIDIA GPU. Allow 17 GiB of storage for the models.
+**Upgrading from v1.0.0, v1.1.0 or v1.1.1?** Close Studio and extract v1.1.2 into a new folder. Copy the `engine/models` folder and the edition files you already have (`Free.safetensors` or `Studio.dsm`) to the same locations in the new folder. Studio verifies and reuses those files. No model download is needed for the same edition.
+
+1. Use 64-bit Windows with **at least 16 GB of system RAM** and a CUDA-capable NVIDIA GPU. Studio checks VRAM separately and supports 12 GB GPUs. Allow 17 GiB of storage for the models.
 2. Extract the app and run `PH-SR Studio.exe`. Check the selected GPU, choose an edition and click **Download**.
 3. Open Studio, drag in a video and try a five-second preview.
 
 **Activate Latest**　You don’t need a separate Studio account. On the PC you plan to use, select **Latest → License**, paste your code and click **Activate** while online. You can then verify your license offline on the same PC with the same Windows account.
 
-The app downloads the selected [model files](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main) on first use. If you prefer ZIP, [download it from Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true).
+The app downloads the selected [model files](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main) on first use. If you prefer ZIP, [download it from Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.2).
+
+## Report a problem
+
+If Studio switches to a slower fallback, an amber message explains why and which method is running. You can let the job continue.
+
+1. If a preview or export fails, try the suggestion in the status bar. If the problem persists, open **Error details** and select **Copy error report for the author**.
+2. Review the copied text, then paste it into a [GitHub issue](https://github.com/ppph-studio/open-jasna-ltx/issues/new) or a new discussion in the [Hugging Face Community](https://huggingface.co/ppphhh26/PH-SR-Studio/discussions). Include the steps that led to the error and whether it happens every time.
+
+Studio does not upload anything automatically. The report includes the settings, GPU information when available and a stack trace with private paths removed. **Open local log** shows the full traceback. The last ten error logs are in `%LOCALAPPDATA%\PH-SR Studio\Logs`. They may contain file names and paths. Keep them private and never post activation codes or license files.
 
 ## ComfyUI Open Source
 
