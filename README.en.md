@@ -1,8 +1,15 @@
 # PH-SR Studio
 
-**English** · [简体中文](README.zh.md) · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.2) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio) · [HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
+**English** · [简体中文](README.zh.md) · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.3) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio) · [HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
 
 PH-SR Studio is a video super-resolution model that increases the resolution of low-detail regions in videos by reconstructing edges and textures. Open Source runs in the Windows app or [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) without activation. Activate Latest in the Windows app.
+
+## What's new in v1.1.3
+
+- Smoother framing when a moving region stops near the edge of the video.
+- Fixed a background brightness flash that could occur when the number of regions changed or two export segments met.
+- Studio now adapts how many windows it processes together to available GPU memory. On compatible GPUs it checks attention performance and accuracy before enabling the faster path.
+- Studio checks available virtual memory before loading the base model and can switch to read-only loading earlier.
 
 ## Comparisons
 
@@ -29,11 +36,11 @@ Both editions use the same low-resolution input. AI-generated details can differ
 
 ## Windows quick start
 
-[Windows x64 · v1.1.2](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.2) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
+[Windows x64 · v1.1.3](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.3) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
 
 ![Windows setup and export](web/tutorial/PH-SR-Studio-EN.webp)
 
-**Upgrading from v1.0.0, v1.1.0 or v1.1.1?** Close Studio and extract v1.1.2 into a new folder. Copy the `engine/models` folder and the edition files you already have (`Free.safetensors` or `Studio.dsm`) to the same locations in the new folder. Studio verifies and reuses those files. No model download is needed for the same edition.
+**Upgrading from an earlier version?** Close Studio and extract v1.1.3 into a new folder. Copy only `engine/models` and the edition files you already have (`Free.safetensors` or `Studio.dsm`) to the same locations in the new folder. Studio verifies and reuses the models. You don’t need to download them again.
 
 1. Use 64-bit Windows with **at least 16 GB of system RAM** and a CUDA-capable NVIDIA GPU. Studio checks VRAM separately and supports 12 GB GPUs. Allow 17 GiB of storage for the models.
 2. Extract the app and run `PH-SR Studio.exe`. Check the selected GPU, choose an edition and click **Download**.
@@ -41,7 +48,7 @@ Both editions use the same low-resolution input. AI-generated details can differ
 
 **Activate Latest**　You don’t need a separate Studio account. On the PC you plan to use, select **Latest → License**, paste your code and click **Activate** while online. You can then verify your license offline on the same PC with the same Windows account.
 
-The app downloads the selected [model files](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main) on first use. If you prefer ZIP, [download it from Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.2).
+The app downloads the selected [model files](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main) on first use. If you prefer ZIP, [download it from Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.3).
 
 ## Report a problem
 

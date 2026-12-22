@@ -1,8 +1,15 @@
 # PH-SR Studio
 
-[English](README.md) · **简体中文** · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.2) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md) · [镜像首页](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
+[English](README.md) · **简体中文** · [下载 Windows 客户端 · HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.3) · [Hugging Face 备用](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.3) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md) · [镜像首页](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
 
 PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区域的分辨率，重建轮廓和纹理。开源版可在 Windows 客户端或 [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) 中使用，无需激活。最新版需在 Windows 客户端中激活。
+
+## v1.1.3 更新说明
+
+- 目标快速移到画面边缘时，裁框会提前减速，减少突然跳动。
+- 修复了处理区域数量变化或导出分段衔接时，背景可能短暂闪暗的问题。
+- 根据可用显存调整同时处理的窗口数量。在兼容显卡上，客户端先检查注意力计算的精度和速度，再决定是否启用加速。
+- 加载底座前先检查可用虚拟内存，余量不足时可提前切换到只读加载。
 
 ## 效果对比
 
@@ -29,11 +36,11 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 
 ## Windows 快速开始
 
-[下载 Windows x64 客户端 · v1.1.2](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.2) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
+[Windows x64 · v1.1.3 · HF Mirror ZIP](https://hf-mirror.com/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.3) · [GitHub 7z](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.1.3/PH-SR-Studio-Windows-x64.7z) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
 
 ![Windows 安装与使用](web/tutorial/PH-SR-Studio-ZH.webp)
 
-**从 v1.0.0、v1.1.0 或 v1.1.1 升级**　关闭 Studio，将 v1.1.2 解压到新目录。把旧版的 `engine/models` 文件夹和已有的版本文件（`Free.safetensors` 或 `Studio.dsm`）复制到新目录的相同位置。启动后会自动校验，继续使用原版本无需重新下载模型。
+**从旧版升级**　关闭 Studio，将 v1.1.3 解压到新目录。只需将原来的 `engine/models` 文件夹和已有的版本文件（`Free.safetensors` 或 `Studio.dsm`）复制到新目录的相同位置。启动时会自动校验，无需重复下载模型。
 
 1. 使用 64 位 Windows，配备**至少 16 GB 系统内存**和支持 CUDA 的 NVIDIA 显卡。显存单独检测，支持 12 GB 显存的显卡。为模型预留 17 GiB 空间。
 2. 解压客户端，运行 `PH-SR Studio.exe`。确认显卡后选择版本，点击「下载所选」。
@@ -41,7 +48,7 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 
 **激活最新版**　无需另行注册 Studio 账号。在准备使用的电脑上选择「最新版」→「授权」，粘贴激活码，点击「联网激活」。之后可在同一台电脑、同一 Windows 账户下离线验证。
 
-首次启动时，客户端会按需下载 [Hugging Face 上的模型](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main)。如需 ZIP 格式，可从 [Hugging Face 下载客户端](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.2)。
+首次启动时，客户端会按需下载[模型文件](https://hf-mirror.com/ppphhh26/PH-SR-Studio/tree/main)。如需 ZIP 格式，优先使用 [HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.3)，也可从 [Hugging Face 主站](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.3)下载。
 
 ## 遇到问题时如何反馈
 
