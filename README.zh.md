@@ -1,6 +1,6 @@
 # PH-SR Studio
 
-[English](README.md) · **简体中文** · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.0/PH-SR-Studio-Windows.zip) · [HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.0) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md)
+[English](README.md) · **简体中文** · **[国内推荐下载 · HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio)** · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.0/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md)
 
 PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区域的分辨率，重建轮廓和纹理。开源版可在 Windows 客户端或 [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) 中使用，无需激活。最新版需在 Windows 客户端中激活。
 
@@ -36,7 +36,9 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 
 ## Windows 快速开始
 
-[Windows x64 · v1.2.0 · ZIP · 298.4 MiB](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.0/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.0) · [HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.0) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
+**国内推荐**　打开 [HF Mirror 项目首页](https://hf-mirror.com/ppphhh26/PH-SR-Studio)，选择 **Files and versions**，进入 `client` 文件夹下载 `PH-SR-Studio-Windows.zip`。
+
+[Windows x64 · v1.2.0 · ZIP · 298.4 MiB](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.0/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.0) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
 
 ![Windows 安装与使用](web/tutorial/PH-SR-Studio-ZH.webp)
 
@@ -50,7 +52,7 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 
 **激活最新版**　无需另行注册 Studio 账号。在准备使用的电脑上选择「最新版」→「授权」，粘贴激活码，点击「联网激活」。之后可在同一台电脑、同一 Windows 账户下离线验证。
 
-[模型文件](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main) · [HF Mirror 备用下载](https://hf-mirror.com/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.0)
+[模型文件](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main) · [HF Mirror 项目首页（国内推荐）](https://hf-mirror.com/ppphhh26/PH-SR-Studio)
 
 ## 遇到问题时如何反馈
 
