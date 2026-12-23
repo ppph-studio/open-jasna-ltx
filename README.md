@@ -1,15 +1,15 @@
 # PH-SR Studio
 
-**English** · [简体中文](README.zh.md) · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.3) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio) · [HF Mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio?v=5b78551af)
+**English** · [简体中文](README.zh.md) · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.0/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio)
 
 PH-SR Studio is a video super-resolution model that increases the resolution of low-detail regions in videos by reconstructing edges and textures. Open Source runs in the Windows app or [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) without activation. Activate Latest in the Windows app.
 
-## What's new in v1.1.3
+## What's new in v1.2.0
 
-- Smoother framing when a moving region stops near the edge of the video.
-- Fixed a background brightness flash that could occur when the number of regions changed or two export segments met.
-- Studio now adapts how many windows it processes together to available GPU memory. On compatible GPUs it checks attention performance and accuracy before enabling the faster path.
-- Studio checks available virtual memory before loading the base model and can switch to read-only loading earlier.
+- **Batch export.** Add videos or folders, set an output folder and start the queue. Pause and resume, skip failed videos or retry just the failures.
+- **Experimental AMD support.** Preview and export with Open Source or licensed Latest on selected Radeon GPUs. Start with AMD A. If you see rendering errors, close Studio and use `Runtime.cmd` to switch to AMD B.
+- **Smaller download.** The Windows ZIP is 298.4 MiB. Studio detects your GPU and installs the matching runtime on demand. Both editions share the base model and VAE.
+- **Disk space estimates.** Before exporting, check the expected output size, peak disk usage and available space. Studio warns you if space looks tight.
 
 ## Comparisons
 
@@ -36,19 +36,21 @@ Both editions use the same low-resolution input. AI-generated details can differ
 
 ## Windows quick start
 
-[Windows x64 · v1.1.3](https://github.com/ppph-studio/open-jasna-ltx/releases/tag/v1.1.3) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
+[Windows x64 · v1.2.0 · ZIP · 298.4 MiB](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.0/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.0) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
 
 ![Windows setup and export](web/tutorial/PH-SR-Studio-EN.webp)
 
-**Upgrading from an earlier version?** Close Studio and extract v1.1.3 into a new folder. Copy only `engine/models` and the edition files you already have (`Free.safetensors` or `Studio.dsm`) to the same locations in the new folder. Studio verifies and reuses the models. You don’t need to download them again.
+**Upgrading?** Close Studio and extract v1.2.0 into a new folder. To reuse your models, copy `engine/models` and any existing `Free.safetensors` or `Studio.dsm` to the same locations. The model files and activation process are unchanged.
 
-1. Use 64-bit Windows with **at least 16 GB of system RAM** and a CUDA-capable NVIDIA GPU. Studio checks VRAM separately and supports 12 GB GPUs. Allow 17 GiB of storage for the models.
-2. Extract the app and run `PH-SR Studio.exe`. Check the selected GPU, choose an edition and click **Download**.
-3. Open Studio, drag in a video and try a five-second preview.
+1. Use 64-bit Windows, **at least 16 GB of system RAM** and an up-to-date graphics driver. Allow about 24 GiB for setup and models, plus space for your videos.
+2. Extract the entire ZIP, keep the `bootstrap` folder and open `PH-SR Studio.exe`. On first launch, Studio automatically downloads the runtime for a single supported AMD architecture (1.40–1.57 GiB). Confirm the GPU on mixed systems or for NVIDIA (CUDA, 2.14 GiB). Installed runtimes are reused.
+3. In **GPU & models**, select an edition and click **Download**. Studio compares Hugging Face and hf-mirror and can resume interrupted downloads. Open a video and try a five-second preview before starting a long export.
+
+**Radeon models to try** include the RX 7600 series, 7700 XT, 7800 XT, 7900, 9060 and 9070 series, and 8050S / 8060S. Full video exports on physical Radeon hardware are still awaiting validation. Mode B uses the CPU for detection and Latest projections while keeping the main model on the GPU.
 
 **Activate Latest**　You don’t need a separate Studio account. On the PC you plan to use, select **Latest → License**, paste your code and click **Activate** while online. You can then verify your license offline on the same PC with the same Windows account.
 
-The app downloads the selected [model files](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main) on first use. If you prefer ZIP, [download it from Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.1.3).
+[Model files](https://huggingface.co/ppphhh26/PH-SR-Studio/tree/main) · [Alternative ZIP on Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.0)
 
 ## Report a problem
 
@@ -57,7 +59,7 @@ If Studio switches to a slower fallback, an amber message explains why and which
 1. If a preview or export fails, try the suggestion in the status bar. If the problem persists, open **Error details** and select **Copy error report for the author**.
 2. Review the copied text, then paste it into a [GitHub issue](https://github.com/ppph-studio/open-jasna-ltx/issues/new) or a new discussion in the [Hugging Face Community](https://huggingface.co/ppphhh26/PH-SR-Studio/discussions). Include the steps that led to the error and whether it happens every time.
 
-Studio does not upload anything automatically. The report includes the settings, GPU information when available and a stack trace with private paths removed. **Open local log** shows the full traceback. The last ten error logs are in `%LOCALAPPDATA%\PH-SR Studio\Logs`. They may contain file names and paths. Keep them private and never post activation codes or license files.
+**Optional feedback.** In **GPU & models**, compatibility reporting and error diagnostics are separate and off by default. We recommend enabling compatibility reporting to improve GPU support and performance. It sends hardware, driver, memory, settings, timing and result data after previews and exports. Diagnostics send sanitized details on errors. Both exclude media, paths and license data. Reports are kept for about 14 days. Keep full local logs, activation codes and license files private.
 
 ## ComfyUI Open Source
 
