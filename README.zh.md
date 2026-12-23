@@ -15,19 +15,25 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 
 ## 效果对比
 
+**下载单画面测试视频**
+
+[手部 MP4 · 1280×720](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/samples/hand-low-res.mp4) · [脚部 MP4 · 720×960](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/samples/feet-low-res.mp4) · [全部测试输入 · ZIP · 8.45 MiB](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/samples/PH-SR-test-inputs.zip)
+
+这两条 MP4 是下方第 1 组中等区域的低清输入，保留原始分辨率，可直接拖入 Studio。
+
 从左到右依次为原片、低清输入、开源版和最新版。每段动图展示 5 种低清效果，三行分别对应小、中、大三种低清区域。
 
 ### 手部
 
 ![手部](web/examples/hand.webp)
 
-[下载高清 MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-Comparison.mp4)
+[下载高清对比视频](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Hand-Comparison.mp4)
 
 ### 脚部
 
 ![脚部](web/examples/testcase.webp)
 
-[下载高清 MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Feet-Comparison.mp4)
+[下载高清对比视频](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Feet-Comparison.mp4)
 
 ## 最新版有哪些提升？
 
