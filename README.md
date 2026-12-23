@@ -1,6 +1,8 @@
 # PH-SR Studio
 
-**English** · [简体中文](README.zh.md) · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.0/PH-SR-Studio-Windows.zip) · **[HF Mirror · 国内推荐 / Recommended in mainland China](https://hf-mirror.com/ppphhh26/PH-SR-Studio)** · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio)
+**English** · [简体中文](README.zh.md) · [Download for Windows](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.0/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio)
+
+**国内推荐**　打开 [Hugging Face 镜像首页（HF Mirror）](https://hf-mirror.com/ppphhh26/PH-SR-Studio)，点击「国内下载」。
 
 PH-SR Studio is a video super-resolution model that increases the resolution of low-detail regions in videos by reconstructing edges and textures. Open Source runs in the Windows app or [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) without activation. Activate Latest in the Windows app.
 
@@ -36,7 +38,7 @@ Both editions use the same low-resolution input. AI-generated details can differ
 
 ## Windows quick start
 
-**For users in mainland China**, we recommend the [HF Mirror project page](https://hf-mirror.com/ppphhh26/PH-SR-Studio). Select **Files and versions**, open the `client` folder and download `PH-SR-Studio-Windows.zip`.
+**For users in mainland China**, open the [Hugging Face mirror](https://hf-mirror.com/ppphhh26/PH-SR-Studio) and click **国内下载** (Download for Windows).
 
 [Windows x64 · v1.2.0 · ZIP · 298.4 MiB](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.0/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.0) · [Tutorial with audio · 2 min 23 sec](https://huggingface.co/ppphhh26/PH-SR-Studio#windows-quick-start) · [Download 1080p MP4](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-EN.mp4)
 
