@@ -15,11 +15,7 @@ PH-SR Studio is a video super-resolution model that increases the resolution of 
 
 ## Comparisons
 
-**Download single-view test inputs**
-
-[Hand MP4 · 1280×720](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/samples/hand-low-res.mp4) · [Feet MP4 · 720×960](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/samples/feet-low-res.mp4) · [All test inputs · ZIP · 8.45 MiB](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/samples/PH-SR-test-inputs.zip)
-
-Drag either MP4 into Studio. Each is the full-frame, low-resolution input from the middle row of the first example below.
+[Download hand and feet test videos (ZIP, 8.45 MiB)](https://github.com/ppph-studio/open-jasna-ltx/raw/refs/heads/main/samples/PH-SR-test-inputs.zip)
 
 The columns show the original, the low-resolution input, Open Source and Latest. Each animation shows five types of detail loss. The rows show small, medium and large low-resolution regions.
 
