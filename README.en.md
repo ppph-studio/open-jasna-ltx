@@ -85,10 +85,10 @@ before use except as provided in Section 2.2.
 
 ## Support this project to get the Latest edition
 
-| Platform | Payment | Latest edition |
-| --- | --- | --- |
-| [Afdian (sign in required)](https://afdian.com/item/1b523f14ff5611f1820652540083324c) | One-time payment | Permanent activation code |
-| [UniFans](https://app.unifans.io/c/ppphhh___) | One-time payment | Permanent activation code |
-| [Ko-fi](https://ko-fi.com/s/713afd0a28) | One-time payment | Permanent activation code |
+| Platform | Payment | Latest edition | Code delivery |
+| --- | --- | --- | --- |
+| [Afdian (sign in required)](https://afdian.com/item/1b523f14ff5611f1820652540083324c) | One-time payment | Permanent activation code | Automatic |
+| [UniFans](https://app.unifans.io/c/ppphhh___) | One-time payment | Permanent activation code | Manual, within 24 hours |
+| [Ko-fi](https://ko-fi.com/s/713afd0a28) | One-time payment | Permanent activation code | Manual, within 24 hours |
 
-Choose one platform. No renewal is required. The author will send your code manually by private message on that platform **within 24 hours** of payment.
+Choose one platform. No renewal is required. Check your private messages on that platform for your code. If it does not arrive, send the author your order number in a private message.
