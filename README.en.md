@@ -85,6 +85,10 @@ before use except as provided in Section 2.2.
 
 ## Support this project to get the Latest edition
 
-[Afdian](https://afdian.com/a/ppphhh-lab/plan)　·　[UniFans](https://app.unifans.io/c/ppphhh___)　·　[Ko-fi](https://ko-fi.com/s/713afd0a28)
+| Platform | Payment | Latest edition |
+| --- | --- | --- |
+| [Afdian (sign in required)](https://afdian.com/item/1b523f14ff5611f1820652540083324c) | One-time payment | Permanent activation code |
+| [UniFans](https://app.unifans.io/c/ppphhh___) | One-time payment | Permanent activation code |
+| [Ko-fi](https://ko-fi.com/s/713afd0a28) | One-time payment | Permanent activation code |
 
-**Getting your code**　Choose one of the platforms above. The author sends activation codes manually **within 24 hours** of payment. Delivery is not automatic.
+Choose one platform. No renewal is required. The author will send your code manually by private message on that platform **within 24 hours** of payment.
