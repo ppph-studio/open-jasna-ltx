@@ -95,6 +95,6 @@ before use except as provided in Section 2.2.
 | --- | --- | --- | --- |
 | [Afdian (sign in required)](https://afdian.com/item/1b523f14ff5611f1820652540083324c) | One-time payment | Permanent activation code | Automatic |
 | [UniFans](https://app.unifans.io/c/ppphhh___) | One-time payment | Permanent activation code | Manual, within 24 hours |
-| [Ko-fi](https://ko-fi.com/s/713afd0a28) | One-time payment | Permanent activation code | Manual, within 24 hours |
+| [Ko-fi](https://ko-fi.com/s/713afd0a28) | One-time payment | Permanent activation code | Automatic email to your checkout address |
 
-Choose one platform. No renewal is required. Check your private messages on that platform for your code. If it does not arrive, send the author your order number in a private message.
+Choose one platform. No renewal is required. For Afdian and UniFans, check your private messages on the platform. On Ko-fi, buy one copy per order and confirm your email address at checkout. If the email is missing, check your spam folder. If you still need help, message the creator on the platform where you paid and include your order number.
