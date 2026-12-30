@@ -1,15 +1,15 @@
 # PH-SR Studio
 
-[English](README.md) · **简体中文** · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.4/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md)
+[English](README.md) · **简体中文** · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.5/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md)
 
 **国内推荐**　请先进入 [HF Mirror 项目首页](https://hf-mirror.com/ppphhh26/PH-SR-Studio)，再点击镜像站页面顶部的「Download for Windows」。
 
 PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区域的分辨率，重建轮廓和纹理。开源版可在 Windows 客户端或 [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) 中使用，无需激活。最新版需在 Windows 客户端中激活。
 
-## v1.2.4 更新说明
+## v1.2.5 更新说明
 
-- **长视频导出更稳。** 遇到短暂断读或轻微时间戳异常时，Studio 会尝试从中断处继续。续跑时，已校验且未变化的分段可直接复用。
-- **AMD 出错时自动重试。** 部分运算出错后，Studio 会切换到兼容模式重试一次。AMD 支持仍为实验性功能。
+- **之前激活失败的用户，请下载 1.2.5。** 部分电脑在验证设备证书或回传验证结果时遇到了问题。新版会自动补交所需的中间证书。请将新版解压到新目录，在原电脑、原 Windows 账户下打开「最新版」→「授权」。
+- **新增「测试激活」，购买前也能用。** 测试无需激活码或模型，不占用授权。建议勾选「测试时自动发送诊断」，方便我们排查。看到「诊断已发送」就不用再手动整理错误信息。测试通过后，用原码点击「联网激活」即可，无需重新购买。已经激活的用户无需重测或重新激活。
 
 ### 其他功能
 
@@ -47,17 +47,19 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 
 **国内推荐**　请先进入 [HF Mirror 项目首页](https://hf-mirror.com/ppphhh26/PH-SR-Studio)，再点击镜像站页面顶部的「Download for Windows」。
 
-[Windows x64 · v1.2.4 · ZIP · 302.3 MiB](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.4/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.4) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
+[Windows x64 · v1.2.5 · ZIP · 302.4 MiB](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.5/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.5) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
 
 ![Windows 安装与使用](web/tutorial/PH-SR-Studio-ZH.webp)
 
-**从旧版升级**　关闭 Studio，将 v1.2.4 解压到新目录。将原来的 `engine/models` 文件夹和已有的 `Free.safetensors`、`Studio.dsm` 复制到新目录的相同位置即可复用。模型和激活方式没有变化。
+**从旧版升级**　关闭 Studio，将 v1.2.5 解压到新目录。将原来的 `engine/models` 文件夹和已有的 `Free.safetensors`、`Studio.dsm` 复制到新目录的相同位置即可复用。已激活的用户可继续使用原有授权。
 
 1. 使用 64 位 Windows，配备**至少 16 GB 系统内存**，并更新显卡驱动。建议为安装和模型预留 24 GiB，另留出处理视频的空间。
 2. 完整解压，保留 `bootstrap` 目录，运行 `PH-SR Studio.exe`。只检测到一种受支持的 AMD 架构时，客户端自动下载对应运行库（1.40–1.57 GiB）。使用 NVIDIA 或混合显卡时，先确认运行模式。NVIDIA 的 CUDA 运行库约 2.14 GiB。已安装的运行库会自动复用。
 3. 打开「显卡与模型」，选择版本并点击「下载所选」。默认在 Hugging Face 和 hf-mirror 间自动测速，支持断点续传。拖入视频，先预览 5 秒，再导出整片。
 
 **AMD 适配范围**包括 RX 7600 系列、7700 XT、7800 XT、7900 系列、9060 系列、9070 系列以及 8050S / 8060S。Radeon 实机整片导出仍待验证。AMD B 由 CPU 辅助检测和最新版投影，主模型仍使用显卡。
+
+**购买前测试**　尚未下载模型也可以直接打开解压目录中的 `Activate.exe`（NVIDIA）或 `ActivateAMD.exe`（AMD），点「测试激活」。测试会向授权服务器提交设备公钥和厂商证书链。如果允许发送诊断，报告包含测试结果、错误阶段与编号、版本、显卡后端、中间证书数量和随机编号，不含激活码、原始证书、视频或文件路径。
 
 **激活最新版**　无需另行注册 Studio 账号。在准备使用的电脑上选择「最新版」→「授权」，粘贴激活码，点击「联网激活」。之后可在同一台电脑、同一 Windows 账户下离线验证。
 
