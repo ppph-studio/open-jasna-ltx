@@ -1,17 +1,15 @@
 # PH-SR Studio
 
-[English](README.md) · **简体中文** · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.3/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md)
+[English](README.md) · **简体中文** · [下载 Windows 客户端](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.4/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md)
 
 **国内推荐**　请先进入 [HF Mirror 项目首页](https://hf-mirror.com/ppphhh26/PH-SR-Studio)，再点击镜像站页面顶部的「Download for Windows」。
 
 PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区域的分辨率，重建轮廓和纹理。开源版可在 Windows 客户端或 [ComfyUI](ComfyUI/PH-SR-Hand-ComfyUI) 中使用，无需激活。最新版需在 Windows 客户端中激活。
 
-## v1.2.3 更新说明
+## v1.2.4 更新说明
 
-- **多人同框更自然。** 人物靠近、交错或分开时，减少局部闪烁和画面跳变。
-- **运动画面更清晰。** 改善快速移动时的细节表现，减少局部画面突然变模糊的情况。
-- **续跑等待更短。** 长视频暂停后能更快继续导出，校验、预处理和 AI 推理的进度也能随时查看。
-- **简化画质和导出设置。** 新任务默认使用「最高画质」，处理上限为 768。想加快处理可选「均衡」，上限为 512。新导出统一使用「节省空间」。
+- **长视频导出更稳。** 遇到短暂断读或轻微时间戳异常时，Studio 会尝试从中断处继续。续跑时，已校验且未变化的分段可直接复用。
+- **AMD 出错时自动重试。** 部分运算出错后，Studio 会切换到兼容模式重试一次。AMD 支持仍为实验性功能。
 
 ### 其他功能
 
@@ -49,11 +47,11 @@ PH-SR Studio 是一款视频超分辨率模型，用于提升视频中低清区�
 
 **国内推荐**　请先进入 [HF Mirror 项目首页](https://hf-mirror.com/ppphhh26/PH-SR-Studio)，再点击镜像站页面顶部的「Download for Windows」。
 
-[Windows x64 · v1.2.3 · ZIP · 302.3 MiB](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.3/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.3) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
+[Windows x64 · v1.2.4 · ZIP · 302.3 MiB](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.2.4/PH-SR-Studio-Windows.zip) · [Hugging Face](https://huggingface.co/ppphhh26/PH-SR-Studio/resolve/main/client/PH-SR-Studio-Windows.zip?download=true&v=1.2.4) · [有声中文教程 · 2 分 32 秒](https://huggingface.co/ppphhh26/PH-SR-Studio/blob/main/README.zh.md#windows-快速开始) · [下载 1080p 教程](https://github.com/ppph-studio/open-jasna-ltx/releases/download/v1.0.0/PH-SR-Studio-ZH.mp4)
 
 ![Windows 安装与使用](web/tutorial/PH-SR-Studio-ZH.webp)
 
-**从旧版升级**　关闭 Studio，将 v1.2.3 解压到新目录。将原来的 `engine/models` 文件夹和已有的 `Free.safetensors`、`Studio.dsm` 复制到新目录的相同位置即可复用。模型和激活方式没有变化。
+**从旧版升级**　关闭 Studio，将 v1.2.4 解压到新目录。将原来的 `engine/models` 文件夹和已有的 `Free.safetensors`、`Studio.dsm` 复制到新目录的相同位置即可复用。模型和激活方式没有变化。
 
 1. 使用 64 位 Windows，配备**至少 16 GB 系统内存**，并更新显卡驱动。建议为安装和模型预留 24 GiB，另留出处理视频的空间。
 2. 完整解压，保留 `bootstrap` 目录，运行 `PH-SR Studio.exe`。只检测到一种受支持的 AMD 架构时，客户端自动下载对应运行库（1.40–1.57 GiB）。使用 NVIDIA 或混合显卡时，先确认运行模式。NVIDIA 的 CUDA 运行库约 2.14 GiB。已安装的运行库会自动复用。
